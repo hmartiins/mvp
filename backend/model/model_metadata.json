@@ -1,0 +1,38 @@
+{
+  "algorithm": "Árvore",
+  "features": [
+    "LIMIT_BAL",
+    "EDUCATION",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6"
+  ],
+  "threshold": 0.26083212015509466,
+  "sklearn_version": "1.6.1",
+  "trained_at": "2026-12-17",
+  "test_metrics": {
+    "accuracy": 0.7696,
+    "precision": 0.4821,
+    "recall": 0.5589,
+    "f1": 0.5177,
+    "roc_auc": 0.7534,
+    "average_precision": 0.513
+  },
+  "sha256": "94853131f7526d755eee651b733fc925e7dd2e5b3d575be515ed3b26a5f25908"
+}

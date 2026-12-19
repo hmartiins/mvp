@@ -1,0 +1,9 @@
+# Versões do scikit-learn e do pandas iguais às do Google Colab usadas para exportar o modelo.
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy>=2.1,<3
+joblib==1.6.0
+flask==3.1.3
+flask-openapi3[swagger]==4.3.2
+pydantic>=2.11,<3
+pytest>=8

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Risco de inadimplência</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Risco de inadimplência no cartão</h1>
+      <p>Informe os dados dos últimos seis meses para estimar o risco de o cliente não pagar a próxima fatura.</p>
+    </header>
+
+    <div class="examples">
+      <span>Preencher com exemplo:</span>
+      <button type="button" data-example="regular">Cliente em dia</button>
+      <button type="button" data-example="late">Cliente com atrasos</button>
+    </div>
+
+    <form id="client-form">
+      <fieldset>
+        <legend>Cliente</legend>
+        <div class="grid">
+          <label>Limite de crédito (NT$)
+            <input type="number" name="LIMIT_BAL" min="1" max="10000000" required>
+          </label>
+          <label>Idade
+            <input type="number" name="AGE" min="18" max="100" required>
+          </label>
+          <label>Escolaridade
+            <select name="EDUCATION" required>
+              <option value="1">Pós-graduação</option>
+              <option value="2" selected>Universidade</option>
+              <option value="3">Ensino médio</option>
+              <option value="4">Outros</option>
+            </select>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Histórico mensal</legend>
+        <table>
+          <thead>
+            <tr><th>Mês</th><th>Situação</th><th>Fatura (NT$)</th><th>Valor pago (NT$)</th></tr>
+          </thead>
+          <tbody id="history"></tbody>
+        </table>
+      </fieldset>
+
+      <button type="submit" class="primary">Classificar</button>
+    </form>
+
+    <section id="result" aria-live="polite" hidden>
+      <h2 id="result-label"></h2>
+      <p id="result-detail"></p>
+      <meter id="result-meter" min="0" max="1"></meter>
+    </section>
+    <p id="error" role="alert" hidden></p>
+
+    <footer>Modelo acadêmico, treinado com dados de Taiwan (2005). Não use para decisões reais de crédito.</footer>
+  </main>
+  <script src="/assets/script.js"></script>
+</body>
+</html>
