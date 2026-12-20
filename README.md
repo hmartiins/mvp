@@ -2,7 +2,7 @@
 
 Classificador que estima se um cliente de cartão de crédito vai ficar inadimplente no mês seguinte, servido por uma aplicação full stack.
 
-[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/SEU_REPOSITORIO/blob/main/notebook/mvp_inadimplencia_cartao.ipynb)
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hmartiins/mvp/blob/main/notebook/mvp_inadimplencia_cartao.ipynb)
 
 ## Estrutura
 
